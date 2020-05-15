@@ -1,5 +1,7 @@
 # Triggers:
 
+## Two Triggers interacting not physically
+
 Kinematic Rigidbody Trigger Collider should trigger each other. So if you set up both collider to
 
 - have a Rigidbody component
